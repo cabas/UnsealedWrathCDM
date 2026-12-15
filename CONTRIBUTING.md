@@ -4,7 +4,7 @@ Thanks for your interest in improving Unsealed Wrath CDM! Bug reports, ideas and
 
 ## Reporting bugs
 
-Open an [issue](https://github.com/cabas/unsealed-wrath-cdm/issues) and include:
+Open an [issue](https://github.com/cabas/UnsealedWrathCDM/issues) and include:
 
 - What you expected and what happened instead.
 - The output of `/uw status` and `/uw debug`, taken right when the problem happens.

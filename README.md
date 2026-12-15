@@ -33,10 +33,12 @@ A lightweight WoW Forever addon for Retribution Paladins that tracks [Unsealed W
 
 Unsealed Wrath stores a copy of your active seal on each melee hit, stacking up to 3 times. Landing a hit with a **different** seal consumes all the stacks, giving the stored seal a chance to activate once per stack.
 
-| Number | Meaning |
-|---|---|
-| ⚪ **White** | The stacks are an echo of your **active** seal. They are still building. |
-| 🟢 **Green** | The stacks are an echo of **another** seal. Your next hit consumes them. |
+| In game | Number | Meaning |
+|:---:|---|---|
+| <img src="media/stacks-white.png" alt="White stack count on the seal icon" width="120"> | ⚪ **White** | The stacks are an echo of your **active** seal. They are still building. |
+| <img src="media/stacks-green.png" alt="Green stack count on the seal icon" width="120"> | 🟢 **Green** | The stacks are an echo of **another** seal. Your next hit consumes them. |
+
+The top number is the stack count; the bottom one is the optional timer.
 
 The colour updates whenever you activate a seal and after every weapon swing. A missed or parried swing keeps it green, because the stacks were not consumed.
 
@@ -44,17 +46,14 @@ The colour updates whenever you activate a seal and after every weapon swing. A 
 
 ### From a release (recommended)
 
-1. Download the latest ZIP from the [Releases](https://github.com/cabas/unsealed-wrath-cdm/releases) page. The ZIP already contains the `UnsealedWrathCDM` folder.
+1. Download the latest ZIP from the [Releases](https://github.com/cabas/UnsealedWrathCDM/releases) page. The ZIP already contains the `UnsealedWrathCDM` folder.
 2. Extract it into `World of Warcraft\_forever_\Interface\AddOns\`.
 3. Restart the game, or type `/reload` if you are already logged in.
 
 ### From source
 
-1. Clone the repository or use **Code → Download ZIP**.
-2. Put the files in a folder named **exactly** `UnsealedWrathCDM` inside `World of Warcraft\_forever_\Interface\AddOns\`.
-
-> [!IMPORTANT]
-> WoW only loads an addon whose folder name matches its `.toc` file. GitHub's ZIP download creates a folder named `unsealed-wrath-cdm-main`, so rename it to `UnsealedWrathCDM`.
+1. Clone the repository into `World of Warcraft\_forever_\Interface\AddOns\`, or use **Code → Download ZIP** and extract it there, removing the `-main` suffix from the folder name.
+2. Restart the game, or type `/reload` if you are already logged in.
 
 ## Usage
 
@@ -75,6 +74,10 @@ The settings window is also available from **Options → AddOns → Unsealed Wra
 | **Timer** | Show or hide, position on the icon, font size, X/Y offset. |
 
 While the window is open, the anchored icon is highlighted and a sample `3` / `12` shows where each text will appear. Use **Preview: green** to see the ready-to-spend colour, and **Reset to defaults** to start over.
+
+<p align="center">
+  <img src="media/settings.png" alt="Unsealed Wrath CDM settings window" width="375">
+</p>
 
 ## FAQ
 

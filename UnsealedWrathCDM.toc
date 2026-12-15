@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Unsealed Wrath CDM
+## Notes: Paladin: shows your Unsealed Wrath stacks (and optionally the timer) on your seal's icon in the EllesmereUI or Blizzard cooldown manager. White = echo of your active seal, green = echo of another seal. /uw for settings.
+## Version: 1.0.0
+## Dependencies: Blizzard_AuraContainer, Blizzard_BuffFrame
+## OptionalDeps: EllesmereUI, EllesmereUICooldownManager
+## SavedVariables: UnsealedWrathCDMDB
+## IconTexture: Interface\Icons\Ability_Warrior_InnerRage
+
+UnsealedWrathCDM.lua

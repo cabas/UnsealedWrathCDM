@@ -44,17 +44,14 @@ The colour updates whenever you activate a seal and after every weapon swing. A 
 
 ### From a release (recommended)
 
-1. Download the latest ZIP from the [Releases](https://github.com/cabas/unsealed-wrath-cdm/releases) page. The ZIP already contains the `UnsealedWrathCDM` folder.
+1. Download the latest ZIP from the [Releases](https://github.com/cabas/UnsealedWrathCDM/releases) page. The ZIP already contains the `UnsealedWrathCDM` folder.
 2. Extract it into `World of Warcraft\_forever_\Interface\AddOns\`.
 3. Restart the game, or type `/reload` if you are already logged in.
 
 ### From source
 
-1. Clone the repository or use **Code → Download ZIP**.
-2. Put the files in a folder named **exactly** `UnsealedWrathCDM` inside `World of Warcraft\_forever_\Interface\AddOns\`.
-
-> [!IMPORTANT]
-> WoW only loads an addon whose folder name matches its `.toc` file. GitHub's ZIP download creates a folder named `unsealed-wrath-cdm-main`, so rename it to `UnsealedWrathCDM`.
+1. Clone the repository into `World of Warcraft\_forever_\Interface\AddOns\`, or use **Code → Download ZIP** and extract it there, removing the `-main` suffix from the folder name.
+2. Restart the game, or type `/reload` if you are already logged in.
 
 ## Usage
 

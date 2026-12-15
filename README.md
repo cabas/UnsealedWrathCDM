@@ -33,10 +33,12 @@ A lightweight WoW Forever addon for Retribution Paladins that tracks [Unsealed W
 
 Unsealed Wrath stores a copy of your active seal on each melee hit, stacking up to 3 times. Landing a hit with a **different** seal consumes all the stacks, giving the stored seal a chance to activate once per stack.
 
-| Number | Meaning |
-|---|---|
-| ⚪ **White** | The stacks are an echo of your **active** seal. They are still building. |
-| 🟢 **Green** | The stacks are an echo of **another** seal. Your next hit consumes them. |
+| In game | Number | Meaning |
+|:---:|---|---|
+| <img src="media/stacks-white.png" alt="White stack count on the seal icon" width="120"> | ⚪ **White** | The stacks are an echo of your **active** seal. They are still building. |
+| <img src="media/stacks-green.png" alt="Green stack count on the seal icon" width="120"> | 🟢 **Green** | The stacks are an echo of **another** seal. Your next hit consumes them. |
+
+The top number is the stack count; the bottom one is the optional timer.
 
 The colour updates whenever you activate a seal and after every weapon swing. A missed or parried swing keeps it green, because the stacks were not consumed.
 
@@ -72,6 +74,10 @@ The settings window is also available from **Options → AddOns → Unsealed Wra
 | **Timer** | Show or hide, position on the icon, font size, X/Y offset. |
 
 While the window is open, the anchored icon is highlighted and a sample `3` / `12` shows where each text will appear. Use **Preview: green** to see the ready-to-spend colour, and **Reset to defaults** to start over.
+
+<p align="center">
+  <img src="media/settings.png" alt="Unsealed Wrath CDM settings window" width="375">
+</p>
 
 ## FAQ
 

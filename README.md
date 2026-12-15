@@ -147,4 +147,4 @@ If you are not comfortable using AI-assisted software, please don't use this add
 
 ## License
 
-Released under the [MIT License](LICENSE). © 2026 Esteban Piñones.
+Released under the [MIT License](LICENSE). © 2026 Cabas.

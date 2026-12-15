@@ -11,9 +11,12 @@ A lightweight WoW Forever addon for Retribution Paladins that tracks [Unsealed W
 [![Class: Paladin](https://img.shields.io/badge/class-Paladin-F58CBA.svg)](#)
 [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow.svg)](https://www.conventionalcommits.org/en/v1.0.0/)
 
-[Features](#features) • [Installation](#installation) • [Usage](#usage) • [Configuration](#configuration) • [FAQ](#faq) • [Contributing](#contributing)
+[Features](#features) • [Installation](#installation) • [Usage](#usage) • [Configuration](#configuration) • [FAQ](#faq) • [Contributing](CONTRIBUTING.md)
 
 </div>
+
+> [!NOTE]
+> This addon was built with the help of AI. See the [AI disclaimer](#ai-disclaimer).
 
 ---
 
@@ -128,24 +131,13 @@ Each seal produces its own echo buff:
 
 ## Contributing
 
-Bug reports, ideas and pull requests are welcome. Please open an [issue](https://github.com/cabas/unsealed-wrath-cdm/issues) first for larger changes.
+Bug reports, ideas and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, open pull requests and write commit messages.
 
-Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/):
+## AI disclaimer
 
-```text
-<type>(<optional scope>): <description>
-```
+This addon was developed with the help of AI tools. The code has been tested in game, but it may contain mistakes or behave in unexpected ways.
 
-| Type | Use for | Example |
-|---|---|---|
-| `feat` | A new feature | `feat(timer): add timer position grid` |
-| `fix` | A bug fix | `fix(color): keep green after a parried swing` |
-| `docs` | Documentation only | `docs: add FAQ entry` |
-| `refactor` | Code change with no new feature or fix | `refactor: split anchor lookup` |
-| `style` | Formatting only | `style: align settings table` |
-| `chore` | Maintenance, versioning, packaging | `chore: bump version to 1.1.0` |
-
-Mark breaking changes with `!` after the type (`feat!: rename slash command`) or with a `BREAKING CHANGE:` footer.
+If you are not comfortable using AI-assisted software, please don't use this addon.
 
 ## Credits
 
